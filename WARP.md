@@ -40,13 +40,6 @@ This file provides guidance to WARP (warp.dev) when working with code in this re
 ### Tests
 No tests detected in this repository.
 
-### Notebooks  
-- Launch Jupyter Lab to work with the document processing notebook:
-  ```bash
-  jupyter lab
-  ```
-- Open `.ipynb_checkpoints/document_processor-checkpoint.ipynb`
-
 ## High-level Architecture and Data Flow
 
 ### PDF Parsing and Text Extraction
